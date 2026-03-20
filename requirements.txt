@@ -1,0 +1,17 @@
+easyocr
+opencv-python
+pytesseract 
+pillow
+numpy
+Scikit-learn
+xgboost 
+joblib
+langchain-groq
+langchain-community
+langchain-core
+chromadb
+langchain-text-spliters
+groq
+transformers
+accelerate
+python-dotenv
